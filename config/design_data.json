@@ -1,0 +1,291 @@
+{
+  "categories": {
+    "architecture": {
+      "name": "Architecture",
+      "description": "Architectural materials, styles, and reference buildings",
+      "materials": [
+        {
+          "name": "Concrete (raw)",
+          "category": "concrete",
+          "hex_colors": ["#8C8C8C", "#A0A0A0", "#6E6E6E"],
+          "description": "Raw exposed concrete with visible formwork lines; brutalist aesthetic.",
+          "source_url": "https://www.archdaily.com/tag/raw-concrete"
+        },
+        {
+          "name": "Glass curtain wall",
+          "category": "glass",
+          "hex_colors": ["#C5E3F0", "#87CEEB", "#4682B4"],
+          "description": "Floor-to-ceiling glass facade, reflective or low-e coated.",
+          "source_url": "https://www.archdaily.com/tag/curtain-wall"
+        },
+        {
+          "name": "Timber cladding",
+          "category": "wood",
+          "hex_colors": ["#C19A6B", "#DEB887", "#8B7355"],
+          "description": "Natural wood exterior cladding; thermally modified or charred (shou sugi ban).",
+          "source_url": "https://www.archdaily.com/tag/wood-cladding"
+        },
+        {
+          "name": "Steel plate facade",
+          "category": "metal",
+          "hex_colors": ["#4A4A4A", "#6B6B6B", "#8C7B7B"],
+          "description": "Weathering steel (Corten) or painted steel panels for monolithic appearance.",
+          "source_url": "https://www.archdaily.com/tag/corten-steel"
+        },
+        {
+          "name": "Brick masonry",
+          "category": "masonry",
+          "hex_colors": ["#B22222", "#CD5C5C", "#F4A460"],
+          "description": "Traditional or contemporary brick; running bond or herringbone pattern.",
+          "source_url": "https://www.archdaily.com/tag/brick-architecture"
+        }
+      ],
+      "color_palettes": [
+        ["#1C1C1E", "#48484A", "#636366", "#AEAEB2"],
+        ["#FFFFFF", "#F5F5F0", "#D4C5A9", "#8B7355"]
+      ],
+      "reference_urls": [
+        "https://www.archdaily.com/",
+        "https://www.archpaper.com/",
+        "https://www.dezeen.com/"
+      ]
+    },
+    "product": {
+      "name": "Product Design",
+      "description": "Industrial design materials, CMF, and reference products",
+      "materials": [
+        {
+          "name": "Anodized aluminum",
+          "category": "metal",
+          "hex_colors": ["#C0C0C0", "#A8A8A8", "#E8E8E8"],
+          "description": "Brushed/anodized aluminum; common in premium consumer electronics.",
+          "source_url": "https://www.materialbank.com/materials/metal"
+        },
+        {
+          "name": "Polycarbonate (PC)",
+          "category": "plastic",
+          "hex_colors": ["#FFFFFF", "#F0F0FF", "#E8E8E8"],
+          "description": "Transparent or translucent injection-molded plastic; high impact resistance.",
+          "source_url": "https://www.materialbank.com/materials/plastic"
+        },
+        {
+          "name": "Silicone rubber",
+          "category": "rubber",
+          "hex_colors": ["#FCE4EC", "#FFF3E0", "#E8F5E9"],
+          "description": "Soft-touch coating or full silicone moldings; food/medical grade available.",
+          "source_url": "https://www.materialbank.com/materials/rubber"
+        },
+        {
+          "name": "Bamboo composite",
+          "category": "wood",
+          "hex_colors": ["#C19A6B", "#D2B48C", "#DEB887"],
+          "description": "Sustainable bamboo fiber composite; warm tone, low VOC.",
+          "source_url": "https://www.archdaily.com/tag/bamboo-design"
+        }
+      ],
+      "color_palettes": [
+        ["#2D2D2F", "#3A3A3C", "#6E6E70", "#AEAEB2"],
+        ["#FAFAFA", "#ECECEC", "#D1D1D1", "#9B9B9B"]
+      ],
+      "reference_urls": [
+        "https://www.contemporist.com/",
+        "https://www.designboom.com/design-tech/",
+        "https://www.core77.com/"
+      ]
+    },
+    "ui_ux": {
+      "name": "UI/UX Design",
+      "description": "Interface design systems, color systems, and component patterns",
+      "materials": [
+        {
+          "name": "Glassmorphism",
+          "category": "style",
+          "hex_colors": ["#F0F4F8", "#C3DAFE", "#E2E8F0"],
+          "description": "Frosted glass effect with backdrop-filter blur; macOS/Big Sur inspiration.",
+          "source_url": "https://braydenmcintosh.com/glassmorphism"
+        },
+        {
+          "name": "Neumorphism",
+          "category": "style",
+          "hex_colors": ["#E0E5EC", "#C6D9F3", "#A3B1C6"],
+          "description": "Soft extruded UI — subtle shadows creating depth without flat borders.",
+          "source_url": "https://blog.uimotion.com/neumorphism-ux"
+        },
+        {
+          "name": "Dark mode palette",
+          "category": "color-system",
+          "hex_colors": ["#0D1117", "#161B22", "#21262D", "#30363D"],
+          "description": "GitHub-inspired dark mode; zinc/gray scale on near-black.",
+          "source_url": "https://github.com/styleguide"
+        },
+        {
+          "name": "Gradient mesh",
+          "category": "style",
+          "hex_colors": ["#FF6B6B", "#4ECDC4", "#45B7D1", "#96E6A1"],
+          "description": "Multi-stop gradients with soft transitions; popular in SaaS dashboards.",
+          "source_url": "https://gradienthunt.com/"
+        }
+      ],
+      "color_palettes": [
+        ["#18181B", "#27272A", "#3F3F46", "#71717A"],
+        ["#F9FAFB", "#F3F4F6", "#E5E7EB", "#D1D5DB"]
+      ],
+      "reference_urls": [
+        "https://www.framer.com/community/templates/",
+        "https://figmacomponents.io/",
+        "https://www.material.io/design"
+      ]
+    },
+    "fashion": {
+      "name": "Fashion Design",
+      "description": "Fabric types, color trends, and fashion references",
+      "materials": [
+        {
+          "name": "Merino wool blend",
+          "category": "fabric",
+          "hex_colors": ["#2F4F4F", "#2E8B57", "#90EE90"],
+          "description": "Fine merino wool; temperature-regulating, odor-resistant.",
+          "source_url": "https://www.fabrics-store.com/wool-fabric/"
+        },
+        {
+          "name": "Organic cotton denim",
+          "category": "fabric",
+          "hex_colors": ["#191970", "#4169E1", "#87CEEB"],
+          "description": "Sustainable denim; low water usage in dye process.",
+          "source_url": "https://www.fabrics-store.com/denim-fabric/"
+        },
+        {
+          "name": "Recycled polyester",
+          "category": "fabric",
+          "hex_colors": ["#808080", "#A9A9A9", "#DCDCDC"],
+          "description": "RPET fiber from post-consumer plastic bottles; 50% less energy.",
+          "source_url": "https://textilesexchange.org/"
+        },
+        {
+          "name": "Leather alternative (vegan)",
+          "category": "material",
+          "hex_colors": ["#8B4513", "#A0522D", "#CD853F"],
+          "description": "Mushroom/Pineapple/cactus leather; zero animal products.",
+          "source_url": "https://www.veganleather.com/"
+        }
+      ],
+      "color_palettes": [
+        ["#2C3E50", "#34495E", "#7F8C8D", "#BDC3C7"],
+        ["#FF6F61", "#FF9E7D", "#FFD166", "#06D6A0"]
+      ],
+      "reference_urls": [
+        "https://www.vogue.com/fashion/",
+        "https://www.style.com/runway/",
+        "https://www.fashionnova.com/"
+      ]
+    },
+    "interior": {
+      "name": "Interior Design",
+      "description": "Interior materials, color schemes, and furniture references",
+      "materials": [
+        {
+          "name": "Terrazzo floor",
+          "category": "flooring",
+          "hex_colors": ["#F5F5DC", "#DEB887", "#D2691E"],
+          "description": "Marble/chippings aggregate in cement base; modern vintage aesthetic.",
+          "source_url": "https://www.houzz.com/magazine/terrazzo-trending-stwvi"
+        },
+        {
+          "name": "Bamboo flooring",
+          "category": "flooring",
+          "hex_colors": ["#DEB887", "#D2B48C", "#CD853F"],
+          "description": "Strand-woven bamboo; hard as oak, sustainable, low VOC finish.",
+          "source_url": "https://www.floordistributor.com/bamboo-flooring/"
+        },
+        {
+          "name": "Wool carpet tile",
+          "category": "flooring",
+          "hex_colors": ["#F5F5F5", "#E0E0E0", "#CCCCCC"],
+          "description": "Modular carpet; sound-dampening, stain-resistant.",
+          "source_url": "https://www.shawcontract.com/"
+        },
+        {
+          "name": "Cork wall panel",
+          "category": "wall",
+          "hex_colors": ["#DA9659", "#C49058", "#B8844F"],
+          "description": "Sustainable cork; acoustic insulation, warm tactile feel.",
+          "source_url": "https://www.sedona.com/products/cork-wall-panel/"
+        }
+      ],
+      "color_palettes": [
+        ["#FFFFFF", "#FAFAFA", "#F0EAD6", "#D2B48C"],
+        ["#3E2723", "#5D4037", "#8D6E63", "#BCAAA4"]
+      ],
+      "reference_urls": [
+        "https://www.archdaily.com/tag/interior-design",
+        "https://www.dezeen.com/interiors/",
+        "https://www.elledecor.com/design-decorate/"
+      ]
+    }
+  },
+  "color_systems": {
+    "name": "Color Systems",
+    "description": "Standardized color models for design production (Pantone, RAL, NCS, Crayola)",
+    "systems": [
+      {
+        "system": "Pantone",
+        "codes": [
+          {"code": "PANTONE 19-4052 TCX", "name": "Classic Blue", "hex": "#0D47A1", "rgb": [13, 71, 161]},
+          {"code": "PANTONE 17-3926 TCX", "name": "Ultra Red", "hex": "#C62828", "rgb": [198, 40, 40]},
+          {"code": "PANTONE 18-3926 TCX", "name": "Neon Green", "hex": "#76FF03", "rgb": [118, 255, 3]},
+          {"code": "PANTONE 15-3919 TCX", "name": "Living Coral", "hex": "#FF6F61", "rgb": [255, 111, 97]},
+          {"code": "PANTONE 16-3920 TCX", "name": "Pastel Blue", "hex": "#B3E5FC", "rgb": [179, 229, 252]},
+          {"code": "PANTONE 19-4052 TPX", "name": "Royal Blue", "hex": "#1A237E", "rgb": [26, 35, 126]},
+          {"code": "PANTONE 18-1662 TPX", "name": "Terra Cotta", "hex": "#BF360C", "rgb": [191, 54, 12]},
+          {"code": "PANTONE 14-4018 TPX", "name": "Sage Green", "hex": "#8D9F7E", "rgb": [141, 159, 126]}
+        ]
+      },
+      {
+        "system": "RAL Classic",
+        "codes": [
+          {"code": "RAL 7016", "name": "Anthracite Grey", "hex": "#263238"},
+          {"code": "RAL 1001", "name": "Beige", "hex": "#E8B94F"},
+          {"code": "RAL 3020", "name": "Traffic Red", "hex": "#C62828"},
+          {"code": "RAL 5002", "name": "Ultramarine Blue", "hex": "#00308F"},
+          {"code": "RAL 6002", "name": "Fern Green", "hex": "#2E7D32"},
+          {"code": "RAL 9010", "name": "Pure White", "hex": "#FAFAFA"}
+        ]
+      },
+      {
+        "system": "NCS",
+        "codes": [
+          {"code": "S 1000-N", "name": "Pure Black", "hex": "#000000"},
+          {"code": "S 0502-Y90R", "name": "Warm White", "hex": "#F8F4E1"},
+          {"code": "S 1085-Y90R", "name": "Light Yellow", "hex": "#FFF8C4"},
+          {"code": "S 2055-Y80R", "name": "Warm Pastel", "hex": "#F4B67E"},
+          {"code": "S 3040-B10G", "name": "Mint Blue", "hex": "#7CB9A1"},
+          {"code": "S 6020-N", "name": "Dusty Rose", "hex": "#8E5B6E"}
+        ]
+      },
+      {
+        "system": "Crayola",
+        "codes": [
+          {"code": "Blue Ribbon", "hex": "#0047AB"},
+          {"code": "Hot Magma", "hex": "#BA160C"},
+          {"code": "Asparagus", "hex": "#87A96B"},
+          {"code": "Unmellow Yellow", "hex": "#FFF652"},
+          {"code": "Wild Strawberry", "hex": "#E4375D"},
+          {"code": "Blueberry Ardbeg", "hex": "#0F2D84"}
+        ]
+      }
+    ]
+  },
+  "design_references": {
+    "name": "Design References",
+    "description": "Curated design inspiration sources by domain",
+    "sources": [
+      {"domain": "architecture", "name": "ArchDaily", "url": "https://www.archdaily.com/", "type": "blog"},
+      {"domain": "architecture", "name": "Dezeen", "url": "https://www.dezeen.com/", "type": "magazine"},
+      {"domain": "product", "name": "Material Bank", "url": "https://www.materialbank.com/", "type": "marketplace"},
+      {"domain": "product", "name": "Formfolio", "url": "https://www.formfolio.design/", "type": "portfolio"},
+      {"domain": "ui_ux", "name": "Framer Community", "url": "https://www.framer.com/community/templates/", "type": "template"},
+      {"domain": "fashion", "name": "Vogue Runway", "url": "https://www.vogue.com/fashion/", "type": "runway"},
+      {"domain": "interior", "name": "Houzz", "url": "https://www.houzz.com/", "type": "inspiration"}
+    ]
+  }
+}

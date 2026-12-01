@@ -1,0 +1,2 @@
+[console_scripts]
+mcp-server-design-data = mcp_server_design_data.server:main
