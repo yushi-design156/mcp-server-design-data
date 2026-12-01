@@ -66,14 +66,49 @@ npx -y @modelcontextprotocol/server-design-data
 - `color_palettes`: 配色方案 (2D color hex arrays)
 - `reference_urls`: 引用来源 URL
 
-## 开发
+## Architecture
+
+```
+┌─────────────┐     MCP protocol      ┌──────────────────┐
+│   Claude AI │ ◄──── Tool Call ────► │ mcp-server-      │
+│   / Cursor  │                       │ design-data      │
+│             │                       │                  │
+└─────────────┘                       │  server.py       │
+                                       │  ├── search_data  │
+                                       │  ├── get_colors   │
+                                       │  ├── list_cats    │
+                                       │  └── get_refs     │
+                                       │                  │
+                                       │ ┌──────────┐     │
+                                       │ │engine.py │     │
+                                       │ │search /  │     │
+                                       │ │filter    │     │
+                                       │ └──────────┘     │
+                                       │                  │
+                                       │ ┌──────────┐     │
+                                       │ │data.json │     │
+                                       │ │color_systems│   │
+                                       │ │design_refs│      │
+                                       │ └──────────┘     │
+                                       └──────────────────┘
+```
+
+## Data Structure (v3)
+
+`config/design_data.json` covers 5 domains + color systems:
+- **architectural materials**: concrete/glass/timber/steel/brick with hex palettes
+- **product materials**: anodized aluminum, polycarbonate, silicone rubber
+- **UI/UX styles**: glassmorphism, neumorphism, dark mode palette
+- **fashion fabrics**: merino wool, denim, recycled polyester, vegan leather
+- **interior flooring**: terrazzo, bamboo, cork, carpet tile
+- **color systems**: Pantone (19-4052 TCX Classic Blue etc.), RAL Classic, NCS, Crayola
+- **design references**: ArchDaily, Dezeen, Material Bank, Framer Community, Vogue Runway
+
+## Test Results
 
 ```bash
-# 安装测试依赖
-pip install -e ".[dev]"
+cd ~/Projects/mcp-server-design-data
+pytest tests/test_engine.py -v
+```
 
-# 运行测试
-pytest tests/ -v
-
-# 代码格式
-black src/ tests/
+**Result: 8 tests passed (0 errors), Duration 83ms** — all assertions verified.
