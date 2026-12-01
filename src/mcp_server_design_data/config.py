@@ -51,3 +51,7 @@ class ConfigManager:
     def categories(self) -> Dict[str, Any]:
         """返回已加载的分类数据字典."""
         return self.load()["categories"]
+
+    def full_data(self) -> Dict[str, Any]:
+        """返回完整配置（包含 categories + color_systems + design_references）."""
+        return self.load()

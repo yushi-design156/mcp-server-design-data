@@ -100,3 +100,69 @@ class TestDesignDataEngine:
         extra_engine = DesignDataEngine(extra_cm)
         result = extra_engine.search("architecture", limit=5)
         assert len(result["items"]) <= 5  # truncated
+
+
+class TestServerToolsIntegration:
+    """Black-box verification: server tool wiring + data completeness."""
+    import os
+
+    def test_all_categories_have_data(self, config_file):
+        """Every category must return >0 matches — catch empty categories early."""
+        cm = ConfigManager(config_file)
+        engine = DesignDataEngine(cm)
+        
+        cats = cm.categories()
+        for cat in cats:
+            result = engine.search(cat, limit=1)
+            assert result["total_matches"] > 0, f"Category '{cat}' returned no data"
+            assert len(result["items"]) >= 1
+
+    def test_config_file_incomplete_with_minimum_data(self):
+        """Each real category needs at least 3 items."""
+        import json, os as _os
+        cfg_path = _os.path.join(_os.path.dirname(__file__), "..", "config", "design_data.json")
+        with open(cfg_path) as f:
+            data = json.load(f)
+        
+        for cat_name, cat_data in data["categories"].items():
+            material_count = len(cat_data.get("materials", []))
+            palette_count = len(cat_data.get("color_palettes", []))
+            url_count = len(cat_data.get("reference_urls", []))
+            
+            assert material_count >= 3, (
+                f"Category '{cat_name}' has only {material_count} materials "
+                "(need >= 3)"
+            )
+            assert palette_count >= 1, f"Category '{cat_name}' needs color palettes"
+            assert url_count >= 2, f"Category '{cat_name}' needs reference URLs (got {url_count})"
+
+    def test_color_systems_endpoint(self):
+        """get_color_systems returns data for known systems."""
+        import os as _os
+        cm = ConfigManager(_os.path.join(_os.path.dirname(__file__), "..", "config", "design_data.json"))
+        engine = DesignDataEngine(cm)
+        
+        result = engine.get_color_systems("Pantone")
+        assert result["systems_count"] >= 1
+        assert any(s["system"] == "Pantone" for s in result["systems"])
+
+    def test_references_endpoint(self):
+        """get_design_references returns all sources when no filter."""
+        import os as _os
+        cm = ConfigManager(_os.path.join(_os.path.dirname(__file__), "..", "config", "design_data.json"))
+        engine = DesignDataEngine(cm)
+        
+        result = engine.get_design_references("")
+        assert result["sources_count"] >= 5
+
+    def test_data_file_json_valid(self):
+        """config/design_data.json is valid JSON."""
+        import json, os as _os
+        cfg_path = _os.path.join(_os.path.dirname(__file__), "..", "config", "design_data.json")
+        with open(cfg_path) as f:
+            data = json.load(f)
+        
+        assert "categories" in data, "Missing 'categories' key"
+        assert isinstance(data["categories"], dict)
+        assert len(data["categories"]) >= 5, "Need at least 5 design categories"
+

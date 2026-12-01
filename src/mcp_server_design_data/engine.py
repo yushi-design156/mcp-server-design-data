@@ -80,7 +80,7 @@ class DesignDataEngine:
     ) -> Dict[str, Any]:
         """跨所有类别搜索."""
         cats = self._cm.categories()
-        all_items: List[Dict[str, All]] = []
+        all_items: List[Dict[str, Any]] = []
         all_palettes: list[list[str]] = []
         all_urls: list[str] = []
 
@@ -124,7 +124,7 @@ class DesignDataEngine:
 
     def get_color_systems(self, system_name: Optional[str] = None) -> Dict[str, Any]:
         """Retrieve color system data (Pantone, RAL, NCS, Crayola)."""
-        raw = self._cm.config_data()
+        raw = self._cm.full_data()
         systems = raw.get("color_systems", {})
         
         if not systems:
@@ -146,7 +146,7 @@ class DesignDataEngine:
 
     def get_design_references(self, domain: Optional[str] = None) -> Dict[str, Any]:
         """Retrieve curated design reference sources by domain."""
-        raw = self._cm.config_data()
+        raw = self._cm.full_data()
         refs = raw.get("design_references", {})
         
         if not refs:

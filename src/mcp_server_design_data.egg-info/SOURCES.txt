@@ -1,3 +1,4 @@
+README.md
 pyproject.toml
 src/mcp_server_design_data/config.py
 src/mcp_server_design_data/engine.py
